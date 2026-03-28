@@ -1,0 +1,1 @@
+make me the snake game from scratch using html css and js files externally. make it minimalist and simple to play. add all the basic features normally found in these kind of games. make it look modern and clean.
